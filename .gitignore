@@ -1,0 +1,26 @@
+# API keys
+.env
+
+# Output data (regenerable from probes.py)
+results.csv
+
+# Downloaded reference data (Day 2 downloads — large, not source code)
+data/
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.geojson
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
